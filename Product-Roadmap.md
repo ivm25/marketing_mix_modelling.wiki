@@ -1,20 +1,26 @@
 # Product Roadmap 
 
-### MVP Version 1
+# MVP Version 1
 
-Description
+## Write a script to account that does a basic multiple linear regression 
 
-### Write a script to account that does a basic multiple linear regression 
+## Build the landing page of your marketing mix modelling app
 
-Description
+## Produce the relevant charts in plotly
 
-### Produce the relevant charts in plotly
+![corelationplot](https://github.com/ivm25/marketing_mix_modelling/assets/44321100/7eb13562-ae0d-4d1f-9af4-95db7a71bfa9)
+
+![newplot](https://github.com/ivm25/marketing_mix_modelling/assets/44321100/6576f9eb-6e41-4781-b89c-24544a0d3a36)
+
 
 ### Version 2
 
 Description:
 
+#### Make sure that the landing page of dash looks neat/readable and informative for any new user
+
 #### Make the script PEP - 8 compliant as much as possible and make modular structures
+
 #### Write Docstrings for the different functions
 
-### Produce the relevant charts in plotly
+#### Write documentation about how a new user can implement the environment and use it on their own systems
