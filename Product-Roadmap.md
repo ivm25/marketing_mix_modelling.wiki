@@ -10,4 +10,11 @@ Description
 
 ### Produce the relevant charts in plotly
 
-Description
+### Version 2
+
+Description:
+
+#### Make the script PEP - 8 compliant as much as possible and make modular structures
+#### Write Docstrings for the different functions
+
+### Produce the relevant charts in plotly
